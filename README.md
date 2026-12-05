@@ -235,7 +235,7 @@ Please avoid including sensitive personal information.
 
 ## About WOOQ
 
-WOOQ is an independently developed, proprietary Windows application.
+WOOQ is software developed by Wastiyn.
 
 This repository provides product information, support resources, and official release downloads. The application source code is not publicly distributed.
 
