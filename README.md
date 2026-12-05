@@ -20,11 +20,11 @@ Whether you're playing a game, watching a video, or using a desktop application,
 
 ### Ekranındaki her şeyi anında anla.
 
-WOOQ, oyunlarda, videolarda ve masaüstü uygulamalarında ekranda gördüğün metinleri gerçek zamanlı olarak algılayıp tercih ettiğin dile çeviren modern bir Windows uygulamasıdır.
+WOOQ, oyunlarda, videolarda ve masaüstü uygulamalarında ekranda gördüğün metinleri gerçek zamanlı olarak algılayan ve tercih ettiğin dile çeviren bir Windows uygulamasıdır.
 
 Ekran görüntüsü almak, metinleri elle kopyalamak veya farklı uygulamalar arasında geçiş yapmak zorunda kalmadan içerikleri anlamanı sağlar.
 
-WOOQ ile çeviriler doğrudan ekranında görüntülenir.
+Çeviriler doğrudan ekranında görüntülenir. Sen de yaptığın işe ara vermeden içeriği takip edebilirsin.
 
 ### ✨ Özellikler
 
@@ -49,9 +49,9 @@ WOOQ ile çeviriler doğrudan ekranında görüntülenir.
 
 Kaynak ve hedef dillerini seç.
 
-**03 — Çevirinin Keyfini Çıkar**
+**03 — Çeviriye Başla**
 
-Çevirileri doğrudan ekranında görüntüle.
+Algılanan metinlerin çevirilerini doğrudan ekranında görüntüle.
 
 ### ⌨️ Klavye Kısayolları
 
@@ -94,7 +94,7 @@ Daha fazla bilgi için [Gizlilik Politikası](PRIVACY.md) sayfasını inceleyebi
 
 **WOOQ ücretsiz mi?**
 
-Güncel kullanım ve lisans koşulları için resmi sürüm sayfasını ve [Kullanıcı Lisans Sözleşmesi'ni](EULA.md) inceleyebilirsin.
+Güncel kullanım ve lisans koşulları için sürüm sayfasını ve [Kullanıcı Lisans Sözleşmesi'ni](EULA.md) inceleyebilirsin.
 
 **WOOQ internetsiz çalışır mı?**
 
@@ -114,11 +114,11 @@ WOOQ desteklenen otomatik güncelleme mekanizmasını kullanır. Güncelleme dav
 
 Windows, tanınmayan uygulamalarda SmartScreen güvenlik uyarısı gösterebilir.
 
-WOOQ'u yalnızca resmi GitHub Releases sayfasından indir. Dosyanın kaynağından emin değilsen çalıştırma ve destek ekibiyle iletişime geç.
+WOOQ'u yalnızca GitHub Releases sayfasından indir. Dosyanın kaynağından emin değilsen çalıştırma.
 
-<img width="1132" height="712" alt="Ekran görüntüsü 2026-12-05 211618" src="https://github.com/user-attachments/assets/b880a423-0330-4095-8b24-938f2c558afa" />
+<img width="1132" height="712" alt="WOOQ Screenshot" src="https://github.com/user-attachments/assets/b880a423-0330-4095-8b24-938f2c558afa" />
 
-<img width="1130" height="717" alt="Ekran görüntüsü 2026-12-05 211137" src="https://github.com/user-attachments/assets/e92802c7-d3f2-4363-bd7b-7ccd5a26beee" />
+<img width="1130" height="717" alt="WOOQ Screenshot" src="https://github.com/user-attachments/assets/e92802c7-d3f2-4363-bd7b-7ccd5a26beee" />
 
 ---
 
@@ -126,11 +126,11 @@ WOOQ'u yalnızca resmi GitHub Releases sayfasından indir. Dosyanın kaynağınd
 
 ### Understand everything on your screen. Instantly.
 
-WOOQ is a modern Windows application that detects on-screen text in real time and translates it into your preferred language.
+WOOQ is a Windows application that detects on-screen text in real time and translates it into your preferred language.
 
 Whether you're playing a game, watching a video, or using desktop applications, WOOQ helps you understand content without manually copying text or switching between applications.
 
-Translations appear directly on your screen.
+Translations appear directly on your screen, allowing you to stay focused on what you're doing.
 
 ### ✨ Features
 
@@ -157,7 +157,7 @@ Select your source and target languages.
 
 **03 — Start Translating**
 
-View translations directly on your screen.
+View detected text and translations directly on your screen.
 
 ### ⌨️ Keyboard Shortcuts
 
@@ -200,7 +200,7 @@ For more information, please review our [Privacy Policy](PRIVACY.md).
 
 **Is WOOQ free?**
 
-Please refer to the official release page and the [End User License Agreement](EULA.md) for current availability and licensing terms.
+Please refer to the release page and the [End User License Agreement](EULA.md) for current availability and licensing terms.
 
 **Is WOOQ available offline?**
 
@@ -220,7 +220,7 @@ WOOQ supports an automatic update mechanism. Update behavior may depend on the a
 
 Windows SmartScreen may display security warnings for applications it does not recognize.
 
-Download WOOQ exclusively from the official GitHub Releases page. If you cannot verify the installer's origin, do not run it and contact support.
+Download WOOQ from the GitHub Releases page. If you cannot verify the installer's origin, do not run it.
 
 ---
 
@@ -228,11 +228,11 @@ Download WOOQ exclusively from the official GitHub Releases page. If you cannot 
 
 Your feedback helps improve WOOQ.
 
-If you encounter a problem or have a suggestion, visit the official issue tracker:
+If you encounter a problem or have a suggestion, visit the GitHub issue tracker:
 
 [**Report an Issue on GitHub**](https://github.com/Wastiyn/WOOQ/issues)
 
-When reporting a bug, include:
+When reporting a bug, please include:
 
 - Your Windows version.
 - Your WOOQ version.
@@ -241,25 +241,25 @@ When reporting a bug, include:
 
 Please avoid including sensitive personal information.
 
-For additional assistance, visit our [Support Guide](SUPPORT.md).
+For additional assistance, visit the [Support Guide](SUPPORT.md).
 
 ---
 
 ## About WOOQ
 
-WOOQ is proprietary software developed by Wastiyn.
+WOOQ is a closed-source Windows application developed by Wastiyn.
 
-This repository provides product information, support resources, and official release downloads. The application source code is not publicly distributed.
+This repository provides product information, documentation, support resources, and release downloads. The application source code is not publicly distributed.
 
 **WOOQ — See it. Read it. Understand it.**
 
-Developed by [Wastiyn](https://github.com/Wastiyn)
+Developed by [Wastiyn](https://github.com/Wastiyn).
 
 [Download Latest Version](https://github.com/Wastiyn/WOOQ/releases/latest) · [GitHub Repository](https://github.com/Wastiyn/WOOQ)
 
-<img width="1137" height="711" alt="Ekran görüntüsü 2026-12-05 211548" src="https://github.com/user-attachments/assets/bb5aace9-6d8d-41f4-bad3-58212786b990" />
+<img width="1137" height="711" alt="WOOQ Screenshot" src="https://github.com/user-attachments/assets/bb5aace9-6d8d-41f4-bad3-58212786b990" />
 
-<img width="1137" height="710" alt="Ekran görüntüsü 2026-12-05 211212" src="https://github.com/user-attachments/assets/9bc4f169-7155-44d2-9b5a-112104f695c0" />
+<img width="1137" height="710" alt="WOOQ Screenshot" src="https://github.com/user-attachments/assets/9bc4f169-7155-44d2-9b5a-112104f695c0" />
 
 ---
 
@@ -267,11 +267,9 @@ Developed by [Wastiyn](https://github.com/Wastiyn)
 
 - [Privacy Policy](PRIVACY.md)
 - [End User License Agreement](EULA.md)
-- [Support](SUPPORT.md)
+- [Support Guide](SUPPORT.md)
 - [Latest Release](https://github.com/Wastiyn/WOOQ/releases/latest)
 
 ---
 
-© 2026 WOOQ. All rights reserved.
-
-Developed by Wastiyn.
+**Developed by Wastiyn.**
