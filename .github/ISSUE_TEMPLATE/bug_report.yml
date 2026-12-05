@@ -1,0 +1,80 @@
+name: Bug Report
+description: Report a problem with WOOQ.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve WOOQ.
+        Please provide enough information to reproduce the issue.
+
+  - type: input
+    id: version
+    attributes:
+      label: WOOQ Version
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows Version
+      options:
+        - Windows 10
+        - Windows 11
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Problem Category
+      options:
+        - Installation
+        - Application Startup
+        - Translation
+        - Overlay
+        - Keyboard Shortcuts
+        - Automatic Updates
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem Description
+      description: Describe what happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open WOOQ.
+        2. Select a screen region.
+        3. Describe the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: What should have happened?
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked existing issues.
+          required: true
+        - label: I have removed sensitive information from attachments.
+          required: true
