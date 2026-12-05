@@ -20,7 +20,7 @@ Whether you're playing a game, watching a video, or using a desktop application,
 
 ### Ekranındaki her şeyi anında anla.
 
-WOOQ, oyunlarda, videolarda ve masaüstü uygulamalarında ekranda gördüğün metinleri gerçek zamanlı olarak algılayan ve istediğin dile çeviren modern bir Windows uygulamasıdır.
+WOOQ, oyunlarda, videolarda ve masaüstü uygulamalarında ekranda gördüğün metinleri gerçek zamanlı olarak algılayıp tercih ettiğin dile çeviren modern bir Windows uygulamasıdır.
 
 Ekran görüntüsü almak, metinleri elle kopyalamak veya farklı uygulamalar arasında geçiş yapmak zorunda kalmadan içerikleri anlamanı sağlar.
 
@@ -30,14 +30,14 @@ WOOQ ile çeviriler doğrudan ekranında görüntülenir.
 
 | Özellik | Açıklama |
 |---|---|
-| 🌍 Çoklu Dil Desteği | Kaynak ve hedef dillerini uygulama içerisinden kolayca değiştir. |
+| 🌍 Çoklu Dil Desteği | Kaynak ve hedef dillerini kolayca değiştir. |
 | ⚡ Gerçek Zamanlı Çeviri | Ekrandaki metinleri algıla ve çevirileri doğrudan görüntüle. |
 | 🎮 Oyun Desteği | Oyun oynarken çevirileri ekran üzerinde takip et. |
 | 🎬 Video Desteği | Video ve medya içeriklerini takip ederken çevirilerden yararlan. |
-| 🖥️ Masaüstü Desteği | Farklı Windows uygulamalarındaki metinleri anlamana yardımcı olur. |
+| 🖥️ Masaüstü Desteği | Windows uygulamalarındaki metinleri anlamana yardımcı olur. |
 | 🌑 Modern Arayüz | Sade ve özelleştirilebilir çeviri katmanı. |
 | ⌨️ Klavye Kısayolları | Temel işlevlere hızlıca eriş. |
-| 🔄 Otomatik Güncelleme | Yeni sürümleri takip et ve desteklenen güncelleme sistemiyle güncel kal. |
+| 🔄 Otomatik Güncelleme | Desteklenen güncelleme mekanizmasıyla güncel kal. |
 
 ### ⚡ Nasıl Kullanılır?
 
@@ -88,15 +88,17 @@ WOOQ, çeviri işlevlerini gerçekleştirmek için aktif internet bağlantısı 
 
 Hassas, kişisel veya gizli bilgileri çevirmek için WOOQ'u kullanmamanızı öneririz.
 
+Daha fazla bilgi için [Gizlilik Politikası](PRIVACY.md) sayfasını inceleyebilirsin.
+
 ### ❓ Sıkça Sorulan Sorular
 
 **WOOQ ücretsiz mi?**
 
-Güncel kullanım ve dağıtım koşulları için resmi Releases sayfasını ziyaret edebilirsin.
+Güncel kullanım ve lisans koşulları için resmi sürüm sayfasını ve [Kullanıcı Lisans Sözleşmesi'ni](EULA.md) inceleyebilirsin.
 
 **WOOQ internetsiz çalışır mı?**
 
-Hayır. Çeviri özellikleri için aktif internet bağlantısı gereklidir.
+Hayır. Çeviri özellikleri için aktif internet bağlantısı gereklidir. Çevrimdışı çeviri desteklenmez.
 
 **Oyun içerisinde çeviri katmanı görünmüyor.**
 
@@ -110,9 +112,10 @@ WOOQ desteklenen otomatik güncelleme mekanizmasını kullanır. Güncelleme dav
 
 **Windows SmartScreen uyarısı gösteriyor.**
 
-Windows, henüz yeterli yayıncı itibarına sahip olmayan uygulamalarda güvenlik uyarısı gösterebilir.
+Windows, tanınmayan uygulamalarda SmartScreen güvenlik uyarısı gösterebilir.
 
-WOOQ'u yalnızca resmi GitHub Releases sayfasından indir. Dosyanın kaynağını doğrulamadan güvenlik uyarılarını geçme.
+WOOQ'u yalnızca resmi GitHub Releases sayfasından indir. Dosyanın kaynağından emin değilsen çalıştırma ve destek ekibiyle iletişime geç.
+
 <img width="1132" height="712" alt="Ekran görüntüsü 2026-12-05 211618" src="https://github.com/user-attachments/assets/b880a423-0330-4095-8b24-938f2c558afa" />
 
 <img width="1130" height="717" alt="Ekran görüntüsü 2026-12-05 211137" src="https://github.com/user-attachments/assets/e92802c7-d3f2-4363-bd7b-7ccd5a26beee" />
@@ -125,7 +128,7 @@ WOOQ'u yalnızca resmi GitHub Releases sayfasından indir. Dosyanın kaynağın�
 
 WOOQ is a modern Windows application that detects on-screen text in real time and translates it into your preferred language.
 
-Whether you're playing games, watching videos, or using desktop applications, WOOQ helps you understand content without taking screenshots, manually copying text, or switching between applications.
+Whether you're playing a game, watching a video, or using desktop applications, WOOQ helps you understand content without manually copying text or switching between applications.
 
 Translations appear directly on your screen.
 
@@ -134,7 +137,7 @@ Translations appear directly on your screen.
 | Feature | Description |
 |---|---|
 | 🌍 Multiple Languages | Easily change your source and target languages. |
-| ⚡ Real-Time Translation | Detect on-screen text and display translations instantly. |
+| ⚡ Real-Time Translation | Detect on-screen text and display translations directly. |
 | 🎮 Gaming Support | Follow translations while playing your favorite games. |
 | 🎬 Video Support | Understand content while watching videos and media. |
 | 🖥️ Desktop Support | Translate text displayed in Windows applications. |
@@ -191,11 +194,17 @@ Text processed for translation may be transmitted to third-party translation ser
 
 We recommend avoiding the translation of sensitive, personal, or confidential information.
 
+For more information, please review our [Privacy Policy](PRIVACY.md).
+
 ### ❓ Frequently Asked Questions
+
+**Is WOOQ free?**
+
+Please refer to the official release page and the [End User License Agreement](EULA.md) for current availability and licensing terms.
 
 **Is WOOQ available offline?**
 
-No. An active internet connection is required for translation functionality.
+No. An active internet connection is required for translation functionality. Offline translation is not supported.
 
 **The translation overlay is not visible in-game.**
 
@@ -209,9 +218,9 @@ WOOQ supports an automatic update mechanism. Update behavior may depend on the a
 
 **Windows SmartScreen displays a warning.**
 
-Windows may display security warnings for applications that have not yet established sufficient publisher reputation.
+Windows SmartScreen may display security warnings for applications it does not recognize.
 
-Download WOOQ exclusively from the official GitHub Releases page. Verify the installer's origin before proceeding.
+Download WOOQ exclusively from the official GitHub Releases page. If you cannot verify the installer's origin, do not run it and contact support.
 
 ---
 
@@ -224,6 +233,7 @@ If you encounter a problem or have a suggestion, visit the official issue tracke
 [**Report an Issue on GitHub**](https://github.com/Wastiyn/WOOQ/issues)
 
 When reporting a bug, include:
+
 - Your Windows version.
 - Your WOOQ version.
 - Steps to reproduce the problem.
@@ -231,11 +241,13 @@ When reporting a bug, include:
 
 Please avoid including sensitive personal information.
 
+For additional assistance, visit our [Support Guide](SUPPORT.md).
+
 ---
 
 ## About WOOQ
 
-WOOQ is software developed by Wastiyn.
+WOOQ is proprietary software developed by Wastiyn.
 
 This repository provides product information, support resources, and official release downloads. The application source code is not publicly distributed.
 
@@ -245,7 +257,6 @@ Developed by [Wastiyn](https://github.com/Wastiyn)
 
 [Download Latest Version](https://github.com/Wastiyn/WOOQ/releases/latest) · [GitHub Repository](https://github.com/Wastiyn/WOOQ)
 
-© WOOQ. All rights reserved.
 <img width="1137" height="711" alt="Ekran görüntüsü 2026-12-05 211548" src="https://github.com/user-attachments/assets/bb5aace9-6d8d-41f4-bad3-58212786b990" />
 
 <img width="1137" height="710" alt="Ekran görüntüsü 2026-12-05 211212" src="https://github.com/user-attachments/assets/9bc4f169-7155-44d2-9b5a-112104f695c0" />
@@ -257,8 +268,10 @@ Developed by [Wastiyn](https://github.com/Wastiyn)
 - [Privacy Policy](PRIVACY.md)
 - [End User License Agreement](EULA.md)
 - [Support](SUPPORT.md)
+- [Latest Release](https://github.com/Wastiyn/WOOQ/releases/latest)
 
 ---
 
 © 2026 WOOQ. All rights reserved.
+
 Developed by Wastiyn.
