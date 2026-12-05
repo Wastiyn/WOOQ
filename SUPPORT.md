@@ -43,8 +43,6 @@ Issue Tracker.
 
 ## Important
 
-WOOQ is proprietary software.
-
 This repository provides official product
 information, release downloads, and support resources.
 
