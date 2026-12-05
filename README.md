@@ -1,137 +1,247 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # WOOQ
 
-**Real-Time Screen Subtitle OCR & Multi-Language Translator**  
-*Oyunlarda, videolarda ve tüm pencerelerde anlık ekran altyazısı okuma & çoklu dil çeviri aracı.*
+### REAL-TIME SCREEN OCR & TRANSLATOR
 
-<br>
+**See it. Read it. Understand it.**
 
-[![Download WOOQ](https://img.shields.io/badge/⬇_DOWNLOAD_/_İNDİR-WOOQ__Setup.exe-00C853?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Wastiyn/WOOQ/releases/latest/download/WOOQ_Setup.exe)
+Oyunlarda, videolarda ve masaüstündeki tüm pencerelerde ekrana gelen metinleri gerçek zamanlı algılayan ve istediğin dile anında çeviren yeni nesil masaüstü aracı.
 
-<br>
+\<br>
 
-![Platform](https://img.shields.io/badge/Windows-10_%2F_11_(64--bit)-161B22?style=flat-square&logo=windows&logoColor=4195E4)
-![Release](https://img.shields.io/github/v/release/Wastiyn/WOOQ?style=flat-square&color=4195E4&label=Version)
-![Downloads](https://img.shields.io/github/downloads/Wastiyn/WOOQ/total?style=flat-square&color=00C853&label=Downloads)
-![Languages](https://img.shields.io/badge/Languages-Multi--Language_(Global)-8957E5?style=flat-square)
 
-<br>
 
-[![TR](https://img.shields.io/badge/TR-4195E4?style=for-the-badge)](#tr)
-&nbsp;
-[![EN](https://img.shields.io/badge/EN-30363D?style=for-the-badge)](#en)
+\<br>
 
-</div>
 
----
 
-## TR
+\
 
-**WOOQ**, oyunlarda, videolarda veya herhangi bir uygulama penceresinde ekrana gelen yazıları gerçek zamanlı olarak okuyan ve uygulama içinden seçtiğin herhangi bir dile anında çeviren hızlı, hafif ve modern bir masaüstü aracıdır.
 
-### Nasıl Çalışır?
+\<br>
 
-| 1. Alanı Seç | 2. Anlık OCR | 3. Canlı Çeviri |
-| :---: | :---: | :---: |
-| Ekranda altyazıların çıktığı bölgeyi belirle. | Yerel OCR motoru metni düşük gecikmeyle okur. | Çeviri, seçtiğin dilde ekranın üzerinde anında görünür. |
+**TR** · [Türkçe](#tr)   |   **EN** · [English](#en)
 
-### Öne Çıkan Özellikler
-
-| Özellik | Açıklama |
-| :--- | :--- |
-| **Çoklu Dil Desteği** | Uygulama içerisinden kaynak ve hedef dilleri dilediğin zaman anlık olarak değiştirebilirsin. |
-| **Hızlı Yerel OCR** | Ekrandaki metinleri minimum CPU kullanımı ve düşük gecikmeyle algılar. |
-| **Oyun & Video Dostu** | Çerçevesiz pencere (Borderless) oyunların ve tüm medya oynatıcıların üstünde sorunsuz çalışır. |
-| **Modern Koyu Arayüz** | Göz yormayan, sade ve özelleştirilebilir altyazı katmanı. |
-| **Otomatik Güncelleme** | Yeni sürümler yayınlandığında uygulama kendini arka planda otomatik günceller. |
-
-### Kurulum
-
-1. Yukarıdaki yeşil **DOWNLOAD / İNDİR** butonuna basarak `WOOQ_Setup.exe` dosyasını indir.
-2. Kurulum sihirbazını çalıştırıp birkaç saniyede kurulumu tamamla.
-3. Masaüstündeki **WOOQ** kısayolundan uygulamayı aç, dilini ve altyazı alanını seç.
-
-### Kısayollar
-
-| Kısayol | İşlev |
-| :---: | :--- |
-| `Alt + W` | Ana menüyü aç / gizle |
-| `Alt + X` | Çeviriyi duraklat / devam ettir |
-| `Alt + C` | Son çeviriyi panoya kopyala |
-
-### Sık Sorulan Sorular
-
-<details>
-<summary><b>Windows SmartScreen ("Kişisel bilgisayarınızı korudu") uyarısı çıkarsa ne yapmalıyım?</b></summary>
-<br>
-Uygulama bağımsız bir geliştirici tarafından yayınlandığı için Windows ilk açılışta uyarı gösterebilir. <b>Ek bilgi (More info)</b> → <b>Yine de çalıştır (Run anyway)</b> seçeneğine tıklayarak güvenle kurabilirsin.
-</details>
-
-<details>
-<summary><b>Oyunlarda altyazı görünmüyorsa ne yapmalıyım?</b></summary>
-<br>
-Oyunun görüntü ayarlarından ekran modunu <b>Tam Ekran (Fullscreen)</b> yerine <b>Çerçevesiz Pencere (Borderless Windowed)</b> olarak ayarlaman yeterlidir.
-</details>
-
-<details>
-<summary><b>Güncellemeleri nasıl alırım?</b></summary>
-<br>
-Tekrar setup indirmen gerekmez. WOOQ açıldığında yeni sürümü otomatik kontrol eder ve kendini günceller.
-</details>
+\</div>
 
 ---
 
-## EN
+\<a name="tr">\</a>
 
-**WOOQ** is a fast, lightweight, and modern desktop application that captures on-screen text in real time from games, videos, or any window and translates it instantly into any language you choose.
+# 🇹🇷 Türkçe
 
-### How It Works
+## Ekranındaki her şeyi anında anla.
 
-| 1. Select Area | 2. Real-Time OCR | 3. Instant Overlay |
-| :---: | :---: | :---: |
-| Pick the subtitle region on your screen. | Local OCR engine reads text with low latency. | Translated text appears cleanly on top in your chosen language. |
+**WOOQ**, oyunlarda, videolarda ve herhangi bir uygulama penceresinde ekrana yansıyan metinleri gerçek zamanlı olarak algılayan ve seçtiğin dile çeviren hafif, hızlı ve modern bir masaüstü uygulamasıdır.
 
-### Key Features
+Altyazıları, oyun içi diyalogları veya ekrandaki diğer metinleri anlamak için artık ekran görüntüsü alıp başka bir uygulamaya geçmene gerek yok.
 
-| Feature | Description |
-| :--- | :--- |
-| **Multi-Language Support** | Switch source and target languages anytime directly inside the app. |
-| **Fast Local OCR** | Detects on-screen text with minimal CPU usage and low latency. |
-| **Game & Video Ready** | Works seamlessly over Borderless Windowed games and media players. |
-| **Modern Dark UI** | Clean, distraction-free overlay and interface design. |
-| **Auto-Updater** | Automatically checks for and installs new releases in the background. |
+WOOQ senin için okur, çevirir ve sonucu doğrudan ekranına yansıtır.
 
-### Installation
+## ⚡ Nasıl Çalışır?
 
-1. Click the green **DOWNLOAD** button above to get `WOOQ_Setup.exe`.
-2. Run the installer and finish setup in seconds.
-3. Launch **WOOQ** from your desktop shortcut, choose your language, and select the subtitle area.
+\<table> \<tr> \<td align="center" width="33%"> \<h3>01 · SELECT\</h3> \<br> \<b>Alanı Belirle\</b> \<br>\<br> Altyazıların veya metinlerin bulunduğu ekran bölgesini seç. \</td> \<td align="center" width="33%"> \<h3>02 · DETECT\</h3> \<br> \<b>Anlık OCR\</b> \<br>\<br> Yerel OCR motoru ekrandaki metinleri düşük gecikmeyle algılasın. \</td> \<td align="center" width="33%"> \<h3>03 · TRANSLATE\</h3> \<br> \<b>Canlı Çeviri\</b> \<br>\<br> Çevrilen metinleri istediğin dilde ekranın üzerinde görüntüle. \</td> \</tr> \</table>
 
-### Hotkeys
+## ✨ Öne Çıkan Özellikler
 
-| Shortcut | Action |
-| :---: | :--- |
-| `Alt + W` | Toggle main menu |
-| `Alt + X` | Pause / Resume translation |
-| `Alt + C` | Copy latest translation to clipboard |
+| Özellik                    | Açıklama                                                                           |
+| :------------------------- | :--------------------------------------------------------------------------------- |
+| 🌍 **Çoklu Dil Desteği**   | Kaynak ve hedef dilleri uygulama içerisinden istediğin zaman değiştirebilirsin.    |
+| ⚡ **Yerel OCR Motoru**     | Ekrandaki metinleri düşük gecikme ve minimum kaynak kullanımı hedefiyle algılar.   |
+| 🎮 **Oyun Dostu**          | Borderless Windowed modundaki oyunların üzerinde çalışacak şekilde tasarlanmıştır. |
+| 🎬 **Video Desteği**       | Medya oynatıcılarında ve farklı uygulama pencerelerinde kullanılabilir.            |
+| 🌑 **Modern Koyu Arayüz**  | Sade, göz yormayan ve özelleştirilebilir altyazı katmanı.                          |
+| 🔄 **Otomatik Güncelleme** | Yeni sürümleri kontrol eder ve güncelleme işlemlerini otomatik gerçekleştirir.     |
 
-### FAQ
+## ⌨️ Klavye Kısayolları
 
-<details>
-<summary><b>Windows SmartScreen says "Windows protected your PC"</b></summary>
-<br>
-Because WOOQ is an indie release without a paid code-signing certificate, Windows may show a warning on first launch. Click <b>More info</b> → <b>Run anyway</b> to proceed.
-</details>
+WOOQ'un temel özelliklerine tek tuş kombinasyonuyla eriş.
 
-<details>
-<summary><b>Overlay is not visible in-game</b></summary>
-<br>
-Switch your game's display mode from Exclusive Fullscreen to <b>Borderless Windowed</b>.
-</details>
+|  Kısayol  | İşlev                           |
+| :-------: | :------------------------------ |
+| `ALT + W` | Ana menüyü aç / gizle           |
+| `ALT + X` | Çeviriyi duraklat / devam ettir |
+| `ALT + C` | Son çeviriyi panoya kopyala     |
+
+## 📥 Kurulum
+
+WOOQ'u kullanmaya başlamak yalnızca birkaç saniye sürer.
+
+**1. İndir**
+
+Yukarıdaki indirme butonuna tıklayarak en güncel `WOOQ_Setup.exe` dosyasını indir.
+
+**2. Kur**
+
+İndirilen kurulum dosyasını çalıştır ve kurulum sihirbazındaki adımları tamamla.
+
+**3. Başlat**
+
+Masaüstündeki WOOQ kısayolunu kullanarak uygulamayı aç.
+
+**4. Kullan**
+
+Kaynak ve hedef dilini belirle, altyazı alanını seç ve gerçek zamanlı çevirinin keyfini çıkar!
+
+## ❓ Sıkça Sorulan Sorular
+
+\<details>
+\<summary>\<b>Windows SmartScreen "Windows bilgisayarınızı korudu" uyarısı gösteriyor.\</b>\</summary>
+
+\<br>
+
+WOOQ bağımsız bir geliştirici tarafından yayımlandığından, dijital imza ve yayıncı itibarı nedeniyle Windows SmartScreen uyarısı gösterebilir.
+
+Dosyayı yalnızca resmi [WOOQ GitHub Releases](https://github.com/Wastiyn/WOOQ/releases) sayfasından indirdiğinden emin ol. Yayıncı ve dosya güvenilirliğini doğrulamadan uyarıyı geçme.
+
+\</details>
+
+\<details>
+\<summary>\<b>Oyun içerisinde çeviri katmanı görünmüyor. Ne yapmalıyım?\</b>\</summary>
+
+\<br>
+
+Bazı oyunların Exclusive Fullscreen modu diğer pencerelerin üzerinde görüntü oluşturulmasını engelleyebilir.
+
+Oyunun görüntü ayarlarından ekran modunu **Borderless Windowed (Çerçevesiz Pencere)** olarak değiştirmeyi dene.
+
+\</details>
+
+\<details>
+\<summary>\<b>Her güncellemede uygulamayı yeniden indirmem gerekiyor mu?\</b>\</summary>
+
+\<br>
+
+Hayır. WOOQ, yeni sürümleri otomatik olarak kontrol eder ve desteklenen güncelleme süreci üzerinden kendisini günceller.
+
+\</details>
+
+\<details>
+\<summary>\<b>WOOQ hangi Windows sürümlerini destekliyor?\</b>\</summary>
+
+\<br>
+
+WOOQ, **Windows 10 ve Windows 11 (64-bit)** sistemler için geliştirilmiştir.
+
+\</details>
 
 ---
 
-<div align="center">
-  <sub>Developed by <b>Wastiyn</b> • Windows 10 / 11 (64-bit)</sub>
-</div>
+\<a name="en">\</a>
+
+# 🇬🇧 English
+
+## Understand everything on your screen. Instantly.
+
+**WOOQ** is a lightweight, fast, and modern desktop application that detects on-screen text in real time from games, videos, and virtually any application window, translating it into your preferred language.
+
+No more taking screenshots, switching applications, or manually copying subtitles.
+
+WOOQ reads, translates, and displays everything directly on your screen.
+
+## ⚡ How It Works
+
+\<table> \<tr> \<td align="center" width="33%"> \<h3>01 · SELECT\</h3> \<br> \<b>Select an Area\</b> \<br>\<br> Choose the screen region containing subtitles or text. \</td> \<td align="center" width="33%"> \<h3>02 · DETECT\</h3> \<br> \<b>Real-Time OCR\</b> \<br>\<br> The local OCR engine detects on-screen text with low latency. \</td> \<td align="center" width="33%"> \<h3>03 · TRANSLATE\</h3> \<br> \<b>Live Translation\</b> \<br>\<br> See translated text displayed directly over your screen. \</td> \</tr> \</table>
+
+## ✨ Key Features
+
+| Feature                       | Description                                                                          |
+| :---------------------------- | :----------------------------------------------------------------------------------- |
+| 🌍 **Multi-Language Support** | Change source and target languages anytime directly inside the application.          |
+| ⚡ **Local OCR Engine**        | Detects on-screen text with low latency and minimal resource usage as a design goal. |
+| 🎮 **Game Friendly**          | Designed to work over games running in Borderless Windowed mode.                     |
+| 🎬 **Video Support**          | Works with media players and various application windows.                            |
+| 🌑 **Modern Dark UI**         | A clean, distraction-free, and customizable subtitle overlay.                        |
+| 🔄 **Automatic Updates**      | Automatically checks for and installs new releases through its update process.       |
+
+## ⌨️ Keyboard Shortcuts
+
+Control WOOQ instantly with simple keyboard combinations.
+
+|  Shortcut | Action                               |
+| :-------: | :----------------------------------- |
+| `ALT + W` | Toggle main menu                     |
+| `ALT + X` | Pause / Resume translation           |
+| `ALT + C` | Copy latest translation to clipboard |
+
+## 📥 Installation
+
+Getting started with WOOQ takes just a few seconds.
+
+**1. Download**
+
+Click the download button above to get the latest `WOOQ_Setup.exe`.
+
+**2. Install**
+
+Run the installer and follow the setup wizard.
+
+**3. Launch**
+
+Open WOOQ using the desktop shortcut.
+
+**4. Enjoy**
+
+Choose your source and target languages, select your subtitle region, and enjoy real-time translation!
+
+## ❓ Frequently Asked Questions
+
+\<details>
+\<summary>\<b>Windows SmartScreen says "Windows protected your PC".\</b>\</summary>
+
+\<br>
+
+As WOOQ is an independently developed application, Windows SmartScreen may display a warning due to its digital signature or publisher reputation.
+
+Make sure you downloaded the installer from the official [WOOQ GitHub Releases](https://github.com/Wastiyn/WOOQ/releases) page. Verify the file's authenticity before proceeding past any security warning.
+
+\</details>
+
+\<details>
+\<summary>\<b>The translation overlay is not visible in-game.\</b>\</summary>
+
+\<br>
+
+Some games restrict external overlays while running in Exclusive Fullscreen mode.
+
+Try changing the game's display mode to **Borderless Windowed** in its graphics settings.
+
+\</details>
+
+\<details>
+\<summary>\<b>Do I need to download the installer for every update?\</b>\</summary>
+
+\<br>
+
+No. WOOQ automatically checks for new releases and updates itself through its supported update process.
+
+\</details>
+
+\<details> \<summary>\<b>Which Windows versions are supported?\</b>\</summary>
+
+\<br>
+
+WOOQ is designed for **Windows 10 and Windows 11 (64-bit)**.
+
+\</details>
+
+---
+
+\<div align="center">
+
+## WOOQ
+
+**Read Everything. Understand More.**
+
+\<br>
+
+
+
+\<br>
+
+**Developed with ❤️ by [Wastiyn](https://github.com/Wastiyn)**
+
+\<sub>Windows 10 / 11 · 64-bit · Real-Time OCR & Translation\</sub>
+
+\</div>
