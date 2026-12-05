@@ -250,3 +250,17 @@ Developed by [Wastiyn](https://github.com/Wastiyn)
 
 <img width="1137" height="710" alt="Ekran görüntüsü 2026-12-05 211212" src="https://github.com/user-attachments/assets/9bc4f169-7155-44d2-9b5a-112104f695c0" />
 
+---
+
+## Resources
+
+- [Privacy Policy](PRIVACY.md)
+- [End User License Agreement](EULA.md)
+- [Security Policy](SECURITY.md)
+- [Support](SUPPORT.md)
+- [Changelog](CHANGELOG.md)
+
+---
+
+© 2026 WOOQ. All rights reserved.
+Developed by Wastiyn.
