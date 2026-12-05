@@ -256,9 +256,7 @@ Developed by [Wastiyn](https://github.com/Wastiyn)
 
 - [Privacy Policy](PRIVACY.md)
 - [End User License Agreement](EULA.md)
-- [Security Policy](SECURITY.md)
 - [Support](SUPPORT.md)
-- [Changelog](CHANGELOG.md)
 
 ---
 
